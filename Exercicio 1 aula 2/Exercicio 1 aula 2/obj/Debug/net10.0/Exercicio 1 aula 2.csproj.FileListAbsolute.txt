@@ -1,0 +1,14 @@
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\obj\Debug\net10.0\Exercicio 1 aula 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\obj\Debug\net10.0\Exercicio 1 aula 2.AssemblyInfoInputs.cache
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\obj\Debug\net10.0\Exercicio 1 aula 2.AssemblyInfo.cs
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\obj\Debug\net10.0\Exercicio 1 aula 2.csproj.CoreCompileInputs.cache
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\bin\Debug\net10.0\Exercicio 1 aula 2.exe
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\bin\Debug\net10.0\Exercicio 1 aula 2.deps.json
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\bin\Debug\net10.0\Exercicio 1 aula 2.runtimeconfig.json
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\bin\Debug\net10.0\Exercicio 1 aula 2.dll
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\bin\Debug\net10.0\Exercicio 1 aula 2.pdb
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\obj\Debug\net10.0\Exercicio 1 aula 2.dll
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\obj\Debug\net10.0\refint\Exercicio 1 aula 2.dll
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\obj\Debug\net10.0\Exercicio 1 aula 2.pdb
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\obj\Debug\net10.0\Exercicio 1 aula 2.genruntimeconfig.cache
+C:\Users\joelf\source\repos\Exercicio 1 aula 2\Exercicio 1 aula 2\obj\Debug\net10.0\ref\Exercicio 1 aula 2.dll

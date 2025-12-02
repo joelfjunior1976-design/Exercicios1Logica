@@ -1,0 +1,14 @@
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\bin\Debug\net10.0\Exercicio5Aula2.exe
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\bin\Debug\net10.0\Exercicio5Aula2.deps.json
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\bin\Debug\net10.0\Exercicio5Aula2.runtimeconfig.json
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\bin\Debug\net10.0\Exercicio5Aula2.dll
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\bin\Debug\net10.0\Exercicio5Aula2.pdb
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\obj\Debug\net10.0\Exercicio5Aula2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\obj\Debug\net10.0\Exercicio5Aula2.AssemblyInfoInputs.cache
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\obj\Debug\net10.0\Exercicio5Aula2.AssemblyInfo.cs
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\obj\Debug\net10.0\Exercicio5Aula2.csproj.CoreCompileInputs.cache
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\obj\Debug\net10.0\Exercicio5Aula2.dll
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\obj\Debug\net10.0\refint\Exercicio5Aula2.dll
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\obj\Debug\net10.0\Exercicio5Aula2.pdb
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\obj\Debug\net10.0\Exercicio5Aula2.genruntimeconfig.cache
+C:\Users\joelf\source\repos\Exercicio5Aula2\Exercicio5Aula2\obj\Debug\net10.0\ref\Exercicio5Aula2.dll

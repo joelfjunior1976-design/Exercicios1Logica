@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joelf\\source\\repos\\Exercicio 0 da aula2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F56D77-8AD2-4CFE-8B70-466EE6A07ACE}|Exercicio 0 da aula2\\Exercicio 0 da aula2.csproj|c:\\users\\joelf\\source\\repos\\exercicio 0 da aula2\\exercicio 0 da aula2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F56D77-8AD2-4CFE-8B70-466EE6A07ACE}|Exercicio 0 da aula2\\Exercicio 0 da aula2.csproj|solutionrelative:exercicio 0 da aula2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\joelf\\source\\repos\\Exercicio 0 da aula2\\Exercicio 0 da aula2\\Program.cs",
+              "RelativeDocumentMoniker": "Exercicio 0 da aula2\\Program.cs",
+              "ToolTip": "C:\\Users\\joelf\\source\\repos\\Exercicio 0 da aula2\\Exercicio 0 da aula2\\Program.cs",
+              "RelativeToolTip": "Exercicio 0 da aula2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T21:00:46.255Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
